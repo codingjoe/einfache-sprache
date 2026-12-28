@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v10.2.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Check the harness
         run: uv run --locked einfache_sprache_evals --selbsttest
       - name: Run the cases
